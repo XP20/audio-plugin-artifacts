@@ -1,0 +1,58 @@
+{
+  "name": "aliasing_decimator",
+
+  "importPaths": ["."],
+  "sourcePaths": ["."],
+  "stringImportPaths": ["."],
+  "targetPath": "target",
+
+  "targetType": "dynamicLibrary",
+
+  "dflags-linux-dmd": ["-defaultlib=libphobos2.a"],
+  "dflags-osx-ldc": ["-static"],
+  "dflags-linux-ldc": ["-link-defaultlib-shared=false"],
+  "dflags-linux-x86_64-ldc": ["-fvisibility=hidden"],
+  "dflags-windows-ldc": [
+    "-dllimport=none",
+    "-defaultlib=phobos2-ldc,druntime-ldc",
+    "-link-defaultlib-shared=false",
+    "-fvisibility=hidden"
+  ],
+
+  "dependencies": {
+    "dplug:client": "~>15.0",
+    "dplug:vst3": "~>15.0",
+    "dplug:au": "~>15.0",
+    "dplug:lv2": "~>15.0",
+    "dplug:clap": "~>15.0",
+    "dplug:flp": "~>15.0"
+  },
+
+  "configurations": [
+    {
+      "name": "VST3",
+      "versions": ["VST3"],
+      "targetType": "dynamicLibrary"
+    },
+    {
+      "name": "AU",
+      "versions": ["AU"],
+      "targetType": "dynamicLibrary"
+    },
+    {
+      "name": "LV2",
+      "versions": ["LV2"],
+      "targetType": "dynamicLibrary"
+    },
+    {
+      "name": "CLAP",
+      "versions": ["CLAP"],
+      "targetType": "dynamicLibrary"
+    },
+    {
+      "name": "FLP",
+      "versions": ["FLP"],
+      "targetType": "dynamicLibrary"
+    }
+  ]
+}
