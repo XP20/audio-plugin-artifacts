@@ -11,6 +11,9 @@ Reverses blocks of samples with adjustable block size.
 <b>Spectral Warp</b>  
 Remaps FFT bins based on exponential curve, with optional inversion.
 
+<b>Spectral Displacer</b>  
+Displaces FFT bins based on their amplitude, with wrap-around.
+
 ## Building
 
 For setup see:  
