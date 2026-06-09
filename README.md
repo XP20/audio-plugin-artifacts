@@ -5,6 +5,9 @@ Monorepo of experimental audio plugins written in [D](https://dlang.org/) using 
 <b>Aliasing Decimator</b>  
 Downsamples input source to target sample rate by blanking samples.
 
+<b>Block Reverse</b>  
+Reverses blocks of samples with adjustable block size.
+
 ## Building
 
 For setup see:  

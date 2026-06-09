@@ -1,0 +1,13 @@
+{
+  "$schema": "https://raw.githubusercontent.com/AuburnSounds/dplug/master/plugin-schema.json",
+
+  "vendorName": "XP20",
+  "vendorUniqueID": "XP20",
+  
+  "pluginName": "Block Reverse",
+  "pluginUniqueID": "XPbr",
+  "publicVersion": "0.1.0",
+  "CFBundleIdentifierPrefix": "com.xp20",
+  "hasGUI": false,
+  "category": "effectOther"
+}
