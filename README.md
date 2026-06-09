@@ -8,6 +8,9 @@ Downsamples input source to target sample rate by blanking samples.
 <b>Block Reverse</b>  
 Reverses blocks of samples with adjustable block size.
 
+<b>Spectral Warp</b>  
+Remaps FFT bins based on exponential curve, with optional inversion.
+
 ## Building
 
 For setup see:  

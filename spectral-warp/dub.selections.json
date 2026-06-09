@@ -1,0 +1,7 @@
+{
+	"fileVersion": 1,
+	"versions": {
+		"dplug": "15.3.0",
+		"intel-intrinsics": "1.14.4"
+	}
+}
